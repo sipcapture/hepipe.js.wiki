@@ -1,8 +1,9 @@
 # HEPIPE Autostart Debian
 
-To start HEPIPE automatically on your Debian/SPCE SIP Server you need a init.d stript for starting the HEPIPE as a service.
+To start HEPIPE automatically on your Debian Server you need a init.d script for starting the HEPIPE as a service.
 
-Requirement: The HEPIPE script is installed sucessfully.
+Requirements: 
+* hepipe.js
 
 ======
 1.) Install forever
