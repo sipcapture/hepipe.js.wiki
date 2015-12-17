@@ -10,8 +10,10 @@ Requirements:
 ```sudo npm install -g forever```
 
 2.) Make a directory for logfiles
-``` sudo mkdir /var/log/forever```
-``` sudo mkdir /var/log/hepipe```
+``` 
+sudo mkdir /var/log/forever
+sudo mkdir /var/log/hepipe
+```
 
 3.) Create Service file
 ``` 
