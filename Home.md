@@ -10,7 +10,9 @@ Requirements:
 ```sudo npm install -g forever```
 
 2.) Make a directory for logfiles
-``` sudo mkdir /var/log/forever```
+``` sudo mkdir /var/log/forever
+    sudo mkdir /var/log/hepipe
+```
 
 3.) Create Service file
 ``` 
@@ -30,7 +32,7 @@ export NODE_PATH=$NODE_PATH:/usr/local/lib/node_modules
 
 case "" in
    start)
-   exec forever --sourceDir=/usr/src/hepipe.js -p /var/log/forever start -o ./log/hepipe.log -e ./log/error.log -a --minUptime 1000 --spinSleepTime 3000 ./hepipe.js
+   exec forever --sourceDir=/usr/src/hepipe.js -p /var/log/forever start -o /var/log/hepipe/hepipe.log -e /var/log/hepipe/error.log -a --minUptime 1000 --spinSleepTime 3000 hepipe.js
    ;;
    stop)
    exec forever stop --sourceDir=/usr/src/hepipe.js hepipe.js
