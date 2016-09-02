@@ -27,11 +27,11 @@ sudo update-rc.d hepipe defaults
 
 5.) Copy this content to the file:
 ```
-#!/bin/sh`
+#!/bin/sh
 export PATH=$PATH:/usr/local/bin
 export NODE_PATH=$NODE_PATH:/usr/local/lib/node_modules
 
-case "" in
+case "$1" in
    start)
    exec forever --sourceDir=/usr/src/hepipe.js -p /var/log/forever start -o /var/log/hepipe/hepipe.log -e /var/log/hepipe/error.log -a --minUptime 1000 --spinSleepTime 3000 hepipe.js
    ;;
